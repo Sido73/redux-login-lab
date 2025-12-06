@@ -1,0 +1,73 @@
+.logout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.logout__container {
+  background-color: white;
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+.logout__container h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.user__name {
+  color: #8d0ada;
+  font-weight: 700;
+}
+
+.user__email {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 10px;
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+}
+
+.user__status {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.status__active {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.logout__button {
+  min-width: 300px;
+  padding: 17px 30px;
+  background: #dc3545;
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 5px;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.logout__button:hover {
+  background: #c82333;
+  transform: translateY(-2px);
+}
+
+.logout__button:active {
+  transform: translateY(0);
+}
